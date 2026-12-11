@@ -1,0 +1,37 @@
+# Local documentation and workspace
+/doc/
+/rule/
+/AGENTS.md
+/TASK_BOARD.md
+/.agents/
+/.codex/
+/.vscode/
+/archived/
+
+# Credentials and machine-specific settings
+/.aws/
+/.ssh/
+.env
+.env.*
+!/.env.example
+*.local.json
+*.local.toml
+*.local.yml
+*.local.yaml
+*.pem
+*.key
+*.pfx
+*.p12
+id_rsa
+id_ed25519
+
+# Dependencies and generated output
+node_modules/
+dist/
+coverage/
+*.log
+*.tsbuildinfo
+__pycache__/
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
